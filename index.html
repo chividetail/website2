@@ -671,7 +671,8 @@
                     </div>
 
                     <div class="input-group">
-                        <input type="tel" id="quick-phone" name="phone" placeholder="Phone Number" required>
+                        <!-- Добавлен плейсхолдер и максимальная длина для автоформатирования -->
+                        <input type="tel" id="quick-phone" name="phone" placeholder="+1 (555) 000-0000" maxlength="17" required>
                     </div>
 
                     <button type="submit" class="submit-btn">Get a Free Quote</button>
@@ -720,6 +721,49 @@
 
         revealElements.forEach(el => {
             revealOnScroll.observe(el);
+        });
+
+        // --- МАСКА ДЛЯ ТЕЛЕФОНА (США) ---
+        const phoneInput = document.getElementById('quick-phone');
+        
+        phoneInput.addEventListener('input', function (e) {
+            // Очищаем всё, кроме цифр (буквы ввести не получится)
+            let digits = e.target.value.replace(/\D/g, '');
+            
+            // Если поле пустое, ничего не делаем
+            if (digits.length === 0) {
+                e.target.value = '';
+                return;
+            }
+            
+            // Принудительно заставляем номер начинаться с 1 (код США)
+            if (digits[0] !== '1') {
+                digits = '1' + digits;
+            }
+            
+            // Обрезаем до 11 цифр (1 код страны + 10 цифр номера)
+            digits = digits.substring(0, 11);
+            
+            // Форматируем строку как +1 (XXX) XXX-XXXX
+            let formatted = '+1';
+            if (digits.length > 1) {
+                formatted += ' (' + digits.substring(1, 4);
+            }
+            if (digits.length >= 5) {
+                formatted += ') ' + digits.substring(4, 7);
+            }
+            if (digits.length >= 8) {
+                formatted += '-' + digits.substring(7, 11);
+            }
+            
+            e.target.value = formatted;
+        });
+
+        // Подставляем +1 при клике на пустое поле
+        phoneInput.addEventListener('focus', function(e) {
+            if (e.target.value === '') {
+                e.target.value = '+1 ';
+            }
         });
 
         // Скрипт отправки данных в Telegram
