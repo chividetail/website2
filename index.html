@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +7,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
@@ -35,6 +35,23 @@
             // Мы не пишем здесь return false, чтобы форма могла успешно отправиться
         }
     </script>
+
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '984181841143547');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=984181841143547&ev=PageView&noscript=1"
+    /></noscript>
+
     <style>
         /* === ПАЛИТРА И ПЕРЕМЕННЫЕ (Cyber-Luxury) === */
         :root {
@@ -49,7 +66,6 @@
             --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
 
-        /* === БАЗОВЫЕ НАСТРОЙКИ === */
         * {
             margin: 0;
             padding: 0;
@@ -86,7 +102,7 @@
             -webkit-backdrop-filter: blur(10px);
             border-bottom: 2px solid var(--neon-cyan);
             box-shadow: 0 4px 20px var(--neon-glow);
-            transition: var(--transition);
+            transform: translateZ(0);
         }
 
         .header-left {
@@ -103,31 +119,30 @@
             color: var(--text-light);
         }
 
-            .logo-area img {
-                height: 45px;
-            }
+        .logo-area img {
+            height: 45px;
+        }
 
         .logo-text {
             display: flex;
             flex-direction: column;
         }
 
-            .logo-text h1 {
-                font-size: 22px;
-                font-weight: 800;
-                letter-spacing: 2px;
-                text-transform: uppercase;
-                line-height: 1;
-                margin-bottom: 2px;
-            }
+        .logo-text h1 {
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            line-height: 1;
+            margin-bottom: 2px;
+        }
 
-            .logo-text span {
-                font-size: 11px;
-                color: var(--text-muted);
-                letter-spacing: 1px;
-            }
+        .logo-text span {
+            font-size: 11px;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
 
-        /* Яркая кнопка бронирования в шапке */
         .btn-header-book {
             background-color: var(--neon-cyan);
             color: #000;
@@ -142,30 +157,29 @@
             transition: var(--transition);
         }
 
-            .btn-header-book:hover {
-                box-shadow: 0 0 25px var(--neon-glow-strong);
-                transform: translateY(-2px);
-            }
+        .btn-header-book:hover {
+            box-shadow: 0 0 25px var(--neon-glow-strong);
+            transform: translateY(-2px);
+        }
 
-        /* Соцсети в шапке справа */
         .header-socials {
             display: flex;
             gap: 20px;
             align-items: center;
         }
 
-            .header-socials a {
-                color: var(--text-light);
-                font-size: 22px;
-                text-decoration: none;
-                transition: var(--transition);
-            }
+        .header-socials a {
+            color: var(--text-light);
+            font-size: 22px;
+            text-decoration: none;
+            transition: var(--transition);
+        }
 
-                .header-socials a:hover {
-                    color: var(--neon-cyan);
-                    text-shadow: 0 0 15px var(--neon-glow);
-                    transform: scale(1.1);
-                }
+        .header-socials a:hover {
+            color: var(--neon-cyan);
+            text-shadow: 0 0 15px var(--neon-glow);
+            transform: scale(1.1);
+        }
 
         /* === ГЛАВНЫЙ ЭКРАН (HERO) === */
         .hero {
@@ -178,14 +192,14 @@
             background: linear-gradient(to bottom, rgba(5,8,12,0) 75%, var(--bg-deep) 100%), url('hero-bg.png') no-repeat center center / cover;
         }
 
-            .hero::after {
-                content: '';
-                position: absolute;
-                inset: 0;
-                background: linear-gradient(90deg, rgba(5,8,12,0.7) 0%, rgba(5,8,12,0) 60%);
-                z-index: 1;
-                pointer-events: none;
-            }
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, rgba(5,8,12,0.7) 0%, rgba(5,8,12,0) 60%);
+            z-index: 1;
+            pointer-events: none;
+        }
 
         .hero-content {
             position: relative;
@@ -231,10 +245,10 @@
             letter-spacing: 2px;
         }
 
-            .section-header span {
-                color: var(--neon-cyan);
-                text-shadow: 0 0 15px var(--neon-glow);
-            }
+        .section-header span {
+            color: var(--neon-cyan);
+            text-shadow: 0 0 15px var(--neon-glow);
+        }
 
         .services-grid {
             display: flex;
@@ -258,11 +272,11 @@
             max-width: 400px;
         }
 
-            .service-card:hover {
-                transform: translateY(-10px);
-                border-color: var(--neon-cyan);
-                box-shadow: 0 15px 30px rgba(0,0,0,0.8), 0 0 25px var(--neon-glow);
-            }
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--neon-cyan);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.8), 0 0 25px var(--neon-glow);
+        }
 
         .card-img-wrapper {
             width: 100%;
@@ -273,13 +287,13 @@
             position: relative;
         }
 
-            .card-img-wrapper img {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                filter: grayscale(40%) contrast(1.1);
-                transition: var(--transition);
-            }
+        .card-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(40%) contrast(1.1);
+            transition: var(--transition);
+        }
 
         .service-card:hover .card-img-wrapper img {
             filter: grayscale(0%) contrast(1.2);
@@ -305,195 +319,133 @@
             flex-grow: 1;
         }
 
-        /* === ФОРМА ЗАЯВКИ (BOOKING) === */
+        /* === ФОРМА ЗАЯВКИ (SIMPLIFIED BOOKING) === */
         .contact-section {
             padding: 100px 5%;
             background: linear-gradient(to bottom, var(--bg-deep), #020305);
             position: relative;
         }
 
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: -40px auto 40px auto;
+        }
+
         .booking-container {
-            max-width: 800px;
+            max-width: 500px;
             margin: 0 auto;
             background: rgba(10, 15, 20, 0.6);
-            padding: 50px;
+            padding: 50px 40px;
             border-radius: 20px;
             border: 1px solid rgba(0, 229, 255, 0.2);
             box-shadow: 0 20px 50px rgba(0,0,0,0.8), inset 0 0 30px rgba(0, 229, 255, 0.05);
             backdrop-filter: blur(20px);
         }
 
-        .form-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
+        .form-stack {
+            display: flex;
+            flex-direction: column;
             gap: 20px;
-        }
-
-        .full-width {
-            grid-column: span 2;
         }
 
         .input-group {
             display: flex;
             flex-direction: column;
-            gap: 8px;
         }
 
-            .input-group label {
-                font-size: 14px;
-                font-weight: 600;
-                color: var(--text-muted);
-                text-transform: uppercase;
-            }
-
-        .required {
-            color: var(--neon-cyan);
-        }
-
-        input[type="text"], input[type="tel"], input[type="email"], select, textarea {
+        input[type="text"], input[type="tel"] {
             width: 100%;
             background: rgba(0, 0, 0, 0.6);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            padding: 16px 20px;
+            padding: 18px 20px;
             color: var(--text-light);
             font-family: var(--font-main);
+            font-size: 16px;
             border-radius: 8px;
             outline: none;
             transition: var(--transition);
         }
 
-        input[type="file"] {
-            width: 100%;
-            background: rgba(0, 0, 0, 0.6);
-            border: 1px dashed rgba(255, 255, 255, 0.3);
-            padding: 14px 20px;
-            color: var(--text-light);
-            font-family: var(--font-main);
-            border-radius: 8px;
-            outline: none;
-            transition: var(--transition);
-            cursor: pointer;
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+            font-weight: 500;
         }
 
-            input[type="file"]::file-selector-button {
-                background: rgba(0, 229, 255, 0.1);
-                border: 1px solid var(--neon-cyan);
-                color: var(--neon-cyan);
-                padding: 8px 16px;
-                border-radius: 4px;
-                margin-right: 15px;
-                cursor: pointer;
-                transition: var(--transition);
-            }
-
-                input[type="file"]::file-selector-button:hover {
-                    background: var(--neon-cyan);
-                    color: #000;
-                }
-
-            input:focus, select:focus, textarea:focus, input[type="file"]:hover {
-                border-color: var(--neon-cyan);
-                box-shadow: 0 0 15px var(--neon-glow);
-                background: rgba(0, 229, 255, 0.05);
-            }
-
-        select option {
-            background: var(--bg-deep);
-            color: white;
-        }
-
-        .checkbox-container {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 15px;
-            margin-top: 10px;
-        }
-
-        .checkbox-wrapper {
-            display: flex;
-            align-items: center;
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            padding: 12px 15px;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-
-            .checkbox-wrapper:hover {
-                border-color: rgba(0, 229, 255, 0.3);
-                background: rgba(0, 229, 255, 0.05);
-            }
-
-            .checkbox-wrapper input[type="checkbox"] {
-                appearance: none;
-                min-width: 20px;
-                width: 20px;
-                height: 20px;
-                border: 2px solid var(--text-muted);
-                border-radius: 4px;
-                margin-right: 12px;
-                position: relative;
-                cursor: pointer;
-                transition: var(--transition);
-                background: transparent;
-                padding: 0;
-            }
-
-                .checkbox-wrapper input[type="checkbox"]:checked {
-                    background-color: var(--neon-cyan);
-                    border-color: var(--neon-cyan);
-                    box-shadow: 0 0 10px var(--neon-glow);
-                }
-
-                    .checkbox-wrapper input[type="checkbox"]:checked::after {
-                        content: '✔';
-                        position: absolute;
-                        color: #000;
-                        font-size: 14px;
-                        font-weight: 900;
-                        top: 50%;
-                        left: 50%;
-                        transform: translate(-50%, -50%);
-                    }
-
-        .checkbox-label {
-            font-size: 14px;
-            color: var(--text-light);
-            cursor: pointer;
-        }
-
-        .disclaimer {
-            font-size: 13px;
-            color: var(--text-muted);
-            font-style: italic;
-            text-align: center;
-            margin-top: 10px;
+        input:focus {
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 15px var(--neon-glow);
+            background: rgba(0, 229, 255, 0.05);
         }
 
         button.submit-btn {
-            grid-column: span 2;
+            width: 100%;
             padding: 20px;
-            background: transparent;
-            color: var(--neon-cyan);
+            background: var(--neon-cyan);
+            color: #000;
             font-family: var(--font-main);
             font-weight: 800;
             font-size: 18px;
             text-transform: uppercase;
             letter-spacing: 2px;
-            border: 2px solid var(--neon-cyan);
+            border: none;
             border-radius: 8px;
             cursor: pointer;
             transition: var(--transition);
             margin-top: 10px;
+            box-shadow: 0 0 15px var(--neon-glow);
         }
 
-            button.submit-btn:hover {
-                background: var(--neon-cyan);
-                color: #000;
-                box-shadow: 0 0 30px var(--neon-glow-strong);
-                transform: translateY(-3px);
-            }
+        button.submit-btn:hover:not(:disabled) {
+            box-shadow: 0 0 30px var(--neon-glow-strong);
+            transform: translateY(-3px);
+            background: #ffffff;
+        }
+
+        button.submit-btn:disabled {
+            background: var(--text-muted);
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        /* === БЛОК ПРЯМОГО ЗВОНКА === */
+        .direct-contact {
+            text-align: center;
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .direct-contact p {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .phone-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--neon-cyan);
+            text-decoration: none;
+            transition: var(--transition);
+            text-shadow: 0 0 15px var(--neon-glow);
+        }
+
+        .phone-link i {
+            font-size: 22px;
+        }
+
+        .phone-link:hover {
+            color: #ffffff;
+            text-shadow: 0 0 25px var(--neon-cyan);
+            transform: scale(1.05);
+        }
 
         /* === ПОДВАЛ (FOOTER) === */
         footer {
@@ -523,28 +475,28 @@
             gap: 15px;
         }
 
-            .social-links a {
-                display: flex;
-                align-items: center;
-                justify-content: center;
-                width: 45px;
-                height: 45px;
-                border-radius: 50%;
-                background: rgba(255, 255, 255, 0.05);
-                color: var(--text-light);
-                font-size: 18px;
-                text-decoration: none;
-                transition: var(--transition);
-                border: 1px solid rgba(255, 255, 255, 0.1);
-            }
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--text-light);
+            font-size: 18px;
+            text-decoration: none;
+            transition: var(--transition);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
 
-                .social-links a:hover {
-                    background: var(--neon-cyan);
-                    color: #000;
-                    border-color: var(--neon-cyan);
-                    box-shadow: 0 0 20px var(--neon-glow);
-                    transform: translateY(-5px);
-                }
+        .social-links a:hover {
+            background: var(--neon-cyan);
+            color: #000;
+            border-color: var(--neon-cyan);
+            box-shadow: 0 0 20px var(--neon-glow);
+            transform: translateY(-5px);
+        }
 
         /* === АНИМАЦИИ ПОЯВЛЕНИЯ === */
         .reveal {
@@ -553,99 +505,50 @@
             transition: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
 
-            .reveal.active {
-                opacity: 1;
-                transform: translateY(0);
-            }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
 
-        /* === АДАПТИВНОСТЬ ДЛЯ ПЛАНШЕТОВ === */
+        /* === АДАПТИВНОСТЬ === */
         @media (max-width: 900px) {
-            .hero-title {
-                font-size: 50px;
-            }
-
-            .form-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .full-width, button.submit-btn {
-                grid-column: 1;
-            }
-
-            .checkbox-container {
-                grid-template-columns: 1fr;
-            }
-
+            .hero-title { font-size: 50px; }
             footer {
                 flex-direction: column;
                 text-align: center;
                 gap: 30px;
             }
-
-            /* Адаптация шапки */
-            .header-left {
-                gap: 15px;
-            }
-
-            .logo-text h1 {
-                font-size: 16px;
-            }
-
-            .logo-text span {
-                font-size: 9px;
-            }
-
-            .logo-area img {
-                height: 35px;
-            }
-
+            .header-left { gap: 15px; }
+            .logo-text h1 { font-size: 16px; }
+            .logo-text span { font-size: 9px; }
+            .logo-area img { height: 35px; }
             .btn-header-book {
                 padding: 8px 12px;
                 font-size: 12px;
                 letter-spacing: 0;
             }
-
-            .header-socials {
-                gap: 10px;
-            }
-
-                .header-socials a {
-                    font-size: 18px;
-                }
+            .header-socials { gap: 10px; }
+            .header-socials a { font-size: 18px; }
         }
 
-        /* === АДАПТИВНОСТЬ ДЛЯ МАЛЕНЬКИХ ТЕЛЕФОНОВ === */
         @media (max-width: 500px) {
-            header {
-                padding: 10px 5%;
+            header { padding: 10px 5%; }
+            .logo-text { display: none; }
+            .header-left { gap: 10px; }
+            
+            .booking-container {
+                padding: 40px 25px; /* Немного меньше отступы на мобильных */
             }
-
-            .logo-text {
-                display: none; /* Скрываем текст лого, чтобы уместить кнопку и соцсети */
+            .phone-link {
+                font-size: 22px;
             }
-
-            .header-left {
-                gap: 10px;
+            .section-header {
+                font-size: 32px;
+                margin-bottom: 20px;
             }
         }
     </style>
-    
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '984181841143547');
-    fbq('track', 'PageView');
-    </script>
-    <noscript><img height="1" width="1" style="display:none"
-    src="https://www.facebook.com/tr?id=984181841143547&ev=PageView&noscript=1"
-    /></noscript>
-    </head>
+</head>
 <body>
 
     <header>
@@ -678,7 +581,6 @@
         <h2 class="section-header reveal">Our <span>Services</span></h2>
 
         <div class="services-grid">
-
             <div class="service-card reveal">
                 <div class="card-img-wrapper">
                     <img src="https://bigsmobile.com/wp-content/uploads/2023/06/auto-detailing-car-interior-eps-2048x1367-1.jpeg" alt="Interior Detailing">
@@ -755,98 +657,34 @@
 
     <section class="contact-section" id="booking">
         <h2 class="section-header reveal">Request a <span>Quote</span></h2>
+        <p class="section-subtitle reveal">Leave your name and number, and we'll reach out to discuss your detailing needs!</p>
 
         <div class="booking-container reveal">
-            <form name="quote-request" method="POST" data-netlify="true" enctype="multipart/form-data">
-
-                <div class="form-grid">
-                    <div class="input-group full-width">
-                        <label for="full-name">Full Name <span class="required">*</span></label>
-                        <input type="text" id="full-name" name="full-name" placeholder="e.g., Dexter Morgan" required>
-                    </div>
-
-                    <div class="input-group full-width">
-                        <label for="vehicle-type">Vehicle Type <span class="required">*</span></label>
-                        <select id="vehicle-type" name="vehicle-type" required>
-                            <option value="" disabled selected>Select vehicle type</option>
-                            <option value="sedan">Sedan</option>
-                            <option value="suv">SUV</option>
-                            <option value="truck">Truck</option>
-                            <option value="coupe">Coupe</option>
-                            <option value="other">Other</option>
-                        </select>
+            <!-- Добавили id="tg-form" для скрипта Telegram -->
+            <form id="tg-form" name="quick-quote" method="POST" data-netlify="true">
+                <!-- Скрытое поле для Netlify -->
+                <input type="hidden" name="form-name" value="quick-quote" />
+                
+                <div class="form-stack">
+                    <div class="input-group">
+                        <input type="text" id="quick-name" name="name" placeholder="Your Name" required>
                     </div>
 
                     <div class="input-group">
-                        <label for="address">Address <span class="required">*</span></label>
-                        <input type="text" id="address" name="address" placeholder="e.g., 123 Main St, Apt 4B" required>
+                        <input type="tel" id="quick-phone" name="phone" placeholder="Phone Number" required>
                     </div>
 
-                    <div class="input-group">
-                        <label for="zip">ZIP Code <span class="required">*</span></label>
-                        <input type="text" id="zip" name="zip" placeholder="12345" required pattern="\d{5}">
-                    </div>
-
-                    <div class="input-group full-width">
-                        <label for="phone">Phone Number <span class="required">*</span></label>
-                        <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
-                    </div>
-
-                    <div class="input-group full-width">
-                        <label>Requested Services</label>
-                        <div class="checkbox-container">
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-interior" value="Interior Detailing">
-                                <span class="checkbox-label">Interior Detailing</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-exterior" value="Exterior Detailing">
-                                <span class="checkbox-label">Exterior Detailing</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-odor" value="Odor Elimination">
-                                <span class="checkbox-label">Odor Elimination</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-headlight" value="Headlight Restoration">
-                                <span class="checkbox-label">Headlight Restoration</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-polishing" value="Paint Polishing / Correction">
-                                <span class="checkbox-label">Paint Polishing / Correction</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-ceramic" value="Ceramic Coating">
-                                <span class="checkbox-label">Ceramic Coating</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-glass" value="Glass Polishing">
-                                <span class="checkbox-label">Glass Polishing & Protection</span>
-                            </label>
-                            <label class="checkbox-wrapper">
-                                <input type="checkbox" name="service-engine" value="Engine Bay Cleaning">
-                                <span class="checkbox-label">Engine Bay Cleaning</span>
-                            </label>
-                        </div>
-                    </div>
-
-                    <div class="input-group full-width">
-                        <label for="photo">Attach a Photo (Optional)</label>
-                        <input type="file" id="photo" name="photo" accept="image/*">
-                    </div>
-
-                    <div class="input-group full-width">
-                        <label for="comments">Comments (Optional)</label>
-                        <textarea id="comments" name="comments" placeholder="Tell us more about your service needs..."></textarea>
-                    </div>
-
-                    <div class="full-width disclaimer">
-                        * Disclaimer: The final price may vary depending on the specific condition of the vehicle, its size, and the final scope of work required.
-                    </div>
-
-                    <button type="submit" class="submit-btn" onclick="gtag_report_conversion()">Submit Request</button>
+                    <button type="submit" class="submit-btn">Get a Free Quote</button>
                 </div>
             </form>
+
+            <!-- Блок прямого контакта / звонка -->
+            <div class="direct-contact">
+                <p>Or skip the form and call us directly:</p>
+                <a href="tel:+14452288190" class="phone-link">
+                    <i class="fa-solid fa-phone"></i> +1 (445) 228-8190
+                </a>
+            </div>
         </div>
     </section>
 
@@ -865,13 +703,12 @@
     </footer>
 
     <script>
+        // Анимации при скролле
         const revealElements = document.querySelectorAll('.reveal');
-
         const revealOptions = {
             threshold: 0.15,
             rootMargin: "0px 0px -50px 0px"
         };
-
         const revealOnScroll = new IntersectionObserver(function (entries, observer) {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
@@ -883,6 +720,70 @@
 
         revealElements.forEach(el => {
             revealOnScroll.observe(el);
+        });
+
+        // Скрипт отправки данных в Telegram
+        document.getElementById('tg-form').addEventListener('submit', async function(e) {
+            e.preventDefault(); // Предотвращаем стандартную перезагрузку страницы
+
+            const btn = this.querySelector('.submit-btn');
+            const originalBtnText = btn.innerText;
+            
+            // Визуальный отклик
+            btn.innerText = 'Sending...';
+            btn.disabled = true;
+
+            const name = document.getElementById('quick-name').value;
+            const phone = document.getElementById('quick-phone').value;
+            
+            // НАСТРОЙКИ TELEGRAM БОТА
+            const botToken = '8911291764:AAHAqf-VzvAY44-cFFrQNzvqtgF1U-TUXgI';
+            // ID группы Telegram
+            const chatId = '-1003861767837'; 
+            
+            const message = `🚨 *Новая заявка с сайта!* 🚨\n\n👤 *Имя:* ${name}\n📞 *Телефон:* ${phone}`;
+
+            const tgUrl = `https://api.telegram.org/bot${botToken}/sendMessage`;
+
+            try {
+                // 1. Отправляем в Telegram
+                await fetch(tgUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        chat_id: chatId,
+                        text: message,
+                        parse_mode: 'Markdown'
+                    })
+                });
+
+                // 2. Отправляем данные в Netlify (чтобы они тоже сохранялись в вашей панели, если нужно)
+                const formData = new FormData(this);
+                await fetch('/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(formData).toString()
+                });
+
+                // 3. Вызываем Google Analytics конверсию
+                if (typeof gtag_report_conversion === 'function') {
+                    gtag_report_conversion();
+                }
+
+                // Успешный фидбек для пользователя
+                btn.innerText = 'Request Sent!';
+                this.reset(); // Очищаем форму
+
+            } catch (error) {
+                console.error('Ошибка при отправке:', error);
+                btn.innerText = 'Error. Try Again';
+            } finally {
+                // Через 3 секунды возвращаем кнопку в исходное состояние
+                setTimeout(() => {
+                    btn.innerText = originalBtnText;
+                    btn.disabled = false;
+                }, 3000);
+            }
         });
     </script>
 </body>
